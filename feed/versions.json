@@ -3,6 +3,15 @@
   "versions": [
     {
       "schema": 1,
+      "version": "0.7.2",
+      "name": "VORTEX-Setup-v0.7.2-x64.exe",
+      "size": 125268666,
+      "sha512": "86b911c2ce36f2b29d92071d550a027bdbb7edb56f8d467673ac51098b6a3f9767716ad7ebf01c995e7ea97f4885b4c83347906e458ae8c34c5f58c7b887a681",
+      "publishedAt": "2026-12-20T01:48:17.662Z",
+      "notes": []
+    },
+    {
+      "schema": 1,
       "version": "0.7.1",
       "name": "VORTEX-Setup-v0.7.1-x64.exe",
       "size": 125268820,
